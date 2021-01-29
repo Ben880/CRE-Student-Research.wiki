@@ -3,7 +3,7 @@
 within this file the reference to participant and user are the same person.
 found in cfg.json
 (updated 1/29/2021)
-* skip_*: skips a phase
+* skip_*: skips a phase if set to 1
 * trial_*: variables and strings for trial phase
 * training_*: variables and strings for training phase
 * practice_*: variables and strings for practice phase
