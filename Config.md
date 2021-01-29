@@ -3,18 +3,18 @@
 within this file the reference to participant and user are the same person.
 found in cfg.json
 (updated 1/29/2021)
-* projectName: name that shows up on the window and output files
-* assetDir: directory for assets
-* dir_assets: new name for assetDir to fit formatting, directory for assets
-* dir_sound: directory for sound stim folder
-* dir_music:  each index in array contains a music type that corelates to a folder in the sound stim directory.
-* devMode: 1=True 2=False, if dev mode is on pressing space will advance practice phases until the keys 'u' or 'i' are pressed
 * skip_*: skips a phase
 * trial_*: variables and strings for trial phase
 * training_*: variables and strings for training phase
 * practice_*: variables and strings for practice phase
 * sm_*: variables and strings for state machine
 * exit_*: variables and strings for exit phase
+* projectName: name that shows up on the window and output files
+* assetDir: directory for assets
+* dir_assets: new name for assetDir to fit formatting, directory for assets
+* dir_sound: directory for sound stim folder
+* dir_music:  each index in array contains a music type that corelates to a folder in the sound stim directory.
+* devMode: 1=True 2=False, if dev mode is on pressing space will advance practice phases until the keys 'u' or 'i' are pressed
 * trainingMoves: random amount of move to use for training section of experiment ([1, 4])
 * trainingTrials: amount of rounds to run in  training before 'requirement' runs (40)
 * trainingRequirementSize: number of runs for participant to do after training Trials. (10)
