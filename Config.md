@@ -7,7 +7,7 @@ found in cfg.json
 * assetDir: directory for assets
 * dir_assets: new name for assetDir to fit formatting, directory for assets
 * dir_sound: directory for sound stim folder
-* dir_music:  each index in array contains a music type that corelates to a path from the sound stim directory. Default "dir_music": ["None", "Relax", "Stress"],
+* dir_music:  each index in array contains a music type that corelates to a folder in the sound stim directory.
 * devMode: 1=True 2=False, if dev mode is on pressing space will advance practice phases until the keys 'u' or 'i' are pressed
 * skip_*: skips a phase
 * trial_*: variables and strings for trial phase
